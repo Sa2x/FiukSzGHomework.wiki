@@ -172,7 +172,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 * Hibás fájl feltöltése
 * illegálisan megszerzett CAFF fájl eladása
 
-**Biztonsági követelmények**
+### **Biztonsági követelmények**
 
 
 <table>
