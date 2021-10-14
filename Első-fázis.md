@@ -392,8 +392,9 @@ autonumber
 
 
 
-3. **Tesztelési** **tervek**
-    5. Funkcionális tesztelés
+# **Tesztelési** **tervek**
+
+## Funkcionális tesztelés
 
 A tesztelés határait a következőképpen határoztuk meg:
 
@@ -402,9 +403,9 @@ A rendszerünk komponenseit külön-külön teszteljük, hogy megbizonyosodjunk 
 A funkcionális tesztelésünket White-box alapú teszteléssel fogjuk elvégezni, a komponensek szempontjából pedig a statikus és a dinamikus működést is tesztek alá vetjük majd. 
 
 
-# Biztonsági tesztelés 
+## Biztonsági tesztelés 
 
-## **Coding standard kiválasztva**
+### **Coding standard kiválasztva**
 
 Az előadáson tanult módszerek alapján a SEI CERT Coding Standards-okat vizsgáltuk meg, amiket a következő oldalon találtunk meg: 
 
@@ -412,7 +413,7 @@ Az előadáson tanult módszerek alapján a SEI CERT Coding Standards-okat vizsg
 
 Mivel Spring Java alapú backendet tervezünk a rendszer backendjének, ezért a Java Coding Standards listájából válogattunk. 
 
-## **Coding standard betartásához statikus elemző**
+### **Coding standard betartásához statikus elemző**
 
 Több elemzőt is kiválasztottunk az általunk használt coding standard teszteléséhez. Ezek a Sonarsource, Findbugs és az Infer. 
 
@@ -422,7 +423,7 @@ A Findbugs -ról bővebben: [http://findbugs.sourceforge.net/](http://findbugs.s
 
 A Infer-ről bővebben: https://infer.netlify.app/
 
-## **Natív CAFF parser dinamikus tesztelése**
+### **Natív CAFF parser dinamikus tesztelése**
 
 A CAFF parser dinamikus tesztelésére a **Valgrind**-et néztük ki, ami egy dinamikus memory leak detektáló komponens. A Valgrind-ról bővebben: **https://valgrind.org/**
 
