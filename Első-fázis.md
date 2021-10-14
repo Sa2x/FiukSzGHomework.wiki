@@ -193,7 +193,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 ![alt_text](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/adatfolyam_diagram.png)
 
 
-1.2. Assetek megjelenítése adatfolyam diagramon 
+    1.2. Assetek megjelenítése adatfolyam diagramon 
 
 
 
@@ -204,7 +204,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 
 ![alt_text](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/komponensdiagram.png)
 
-2.1. Komponens diagram
+    2.1. Komponens diagram
 
 
 
