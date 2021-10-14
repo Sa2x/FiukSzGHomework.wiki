@@ -48,7 +48,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 
 
 
- ## **Use-case-ek felsorolása**
+## **Use-case-ek felsorolása**
 
 <table>
   <tr>
@@ -147,13 +147,11 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
     1.1 Use-Case diagram: A felhasználó és az adminisztrátor
 
 
-### 
 
 
+## Threat, Risk, Vulnerability Analysis
 
-    2. Threat, Risk, Vulnerability Analysis
-
-**Stride használata threatek meghatározásánál**
+### **Stride használata threatek meghatározásánál**
 
 
 
@@ -166,7 +164,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 * Admin jogosultság megszerzése a támadó által
 * Admin által szándékos kártétel az adatbázisban
 
-**Abuse casek**
+### **Abuse casek**
 
 
 
@@ -250,7 +248,8 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 
 
 # **Design**
-    ## UML komponens diagram
+
+## UML komponens diagram
 
 
 
@@ -264,7 +263,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 
 
 
-   ## UML szekvencia diagramok 
+## UML szekvencia diagramok 
 
 A szekvenciadiagramokat egy online diagramszerkesztő eszköz, a Mermaid segítségével készítettük el. Mivel a követelményeket atomi részekre vagyis use-case-kre bontottuk, ezért minden egyes használati esethez csupán egy szekvenciadiagram tartozik. A használati esetek hiba nélküli és hibás lefutásait egy szekvencián ábrázoltuk, alternatív blokkok használatával. 
 
