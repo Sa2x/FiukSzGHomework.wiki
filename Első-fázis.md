@@ -42,15 +42,7 @@ Conversion notes:
 <p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
 
 
-
-# Számítógép-biztonság
-
-
-### **Github repo: [https://github.com/Sa2x/FiukSzGHomework](https://github.com/Sa2x/FiukSzGHomework)**
-
-
-
-1. **Követelmények**
+# **Követelmények**
 
 Az online áruházunk számára megvalósítandó követelmények listáját szigorúan a feladatkiírásban található funkcionalitás (funkcionális követelmények) alapján gyűjtöttük össze. Az egyes követelményekhez az alábbi használati eseteket társítottuk. 
 
@@ -257,8 +249,8 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 
 
 
-2. **Design**
-    3. UML komponens diagram
+# **Design**
+    ## UML komponens diagram
 
 
 
@@ -272,7 +264,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 
 
 
-    4. UML szekvencia diagramok 
+   ## UML szekvencia diagramok 
 
 A szekvenciadiagramokat egy online diagramszerkesztő eszköz, a Mermaid segítségével készítettük el. Mivel a követelményeket atomi részekre vagyis use-case-kre bontottuk, ezért minden egyes használati esethez csupán egy szekvenciadiagram tartozik. A használati esetek hiba nélküli és hibás lefutásait egy szekvencián ábrázoltuk, alternatív blokkok használatával. 
 
@@ -411,8 +403,7 @@ A rendszerünk komponenseit külön-külön teszteljük, hogy megbizonyosodjunk 
 A funkcionális tesztelésünket White-box alapú teszteléssel fogjuk elvégezni, a komponensek szempontjából pedig a statikus és a dinamikus működést is tesztek alá vetjük majd. 
 
 
-
-    6. Biztonsági tesztelés 
+# Biztonsági tesztelés 
 
 **Coding standard kiválasztva**
 
