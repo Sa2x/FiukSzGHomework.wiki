@@ -287,7 +287,7 @@ autonumber
 
 **CAF04 - CAFF fájl megjegyzés**
 
-![alt_text](ihttps://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/caf04_image_exists.svg)
+![alt_text](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/caf04_image_exists.svg)
 
 ![alt_text](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/caf04_role_error.svg)
 
