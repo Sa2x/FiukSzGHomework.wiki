@@ -48,7 +48,7 @@ Az online áruházunk számára megvalósítandó követelmények listáját szi
 
 
 
-    1. **Use-case-ek felsorolása**
+ ## **Use-case-ek felsorolása**
 
 <table>
   <tr>
