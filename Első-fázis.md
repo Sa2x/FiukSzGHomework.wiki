@@ -314,7 +314,8 @@ Mivel Spring Java alapú backendet tervezünk a rendszer backendjének, ezért a
 
 ### **Coding standard betartásához statikus elemző**
 
-Több elemzőt is kiválasztottunk az általunk használt coding standard teszteléséhez. Ezek a Sonarsource, Findbugs és az Infer. 
+Több elemzőt is kiválasztottunk az általunk használt coding standard teszteléséhez. Ezek a Sonarsource, Findbugs és az Infer.
+Ezeket mind kipróbáljuk a fejlesztés során és a legmegfelelőbbet fogjuk használni hosszútávon.
 
 A Sonarsource-ról bővebben: https://www.sonarsource.com/java/
 
