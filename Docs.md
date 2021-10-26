@@ -20,11 +20,11 @@
 * Képek böngészése
 * Egy grid van implementálva, a caff-ok egy egy kártyába vannak beleültetve, amelyeket megjelenít az oldal
 * egy egy kártyán látszik a maga caff animáció, a neve, a feltötő neve
-</br>
+
 * ha felhasználó be van jelentkezve megjelenik 2 gomb a kártyán: egy download és egy add comment
 * az adminank megjelenik plusz 1 gomb: delete
 * a download gomb megnyomásával letöltötödik a kép
 * az add comment gomb megnyomásával átnavigál minket a kép oldalára (add comment to caff)
 
-## **UPLOAD
+## **UPLOAD**
 * Kép feltöltése
