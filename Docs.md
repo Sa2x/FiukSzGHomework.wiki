@@ -7,6 +7,7 @@
 * fullname: string
 * email : string
 * password : string
+* profile_picture : caff
 * admin : bool
 
 ### Image
@@ -34,7 +35,7 @@
 * register
 * upload
 * add comment to caff
-* edit profiles (only admin)
+* profiles (only admin)
 
 
 ### **NAVBAR és SLIDEBAR:** 
@@ -61,18 +62,34 @@
 * submit gombbal bekerül az adatbázisba a kép
 * cancel gombbal visszanavigál a home page-re
 
-### login
+### **LOGIN**
 * a felhasználó bejelentkezése
 * felhasználó név
 * jelszó
 * submit -> bejelentkezés
 * cancel vissza a home-ra
 
-### register
+### **REGISTER**
 * a felhasználó regisztrációja
 * felhasználó név
 * teljes név
 * jelszó
 * jelszó megerősítés
-* submit -> bejelentkezés
+* submit -> regisztráció
 * cancel vissza a home-ra
+
+### **ADD_COMMENT**
+* megnyitja a kép adatlapját
+* alul felsorolja a kommenteket, illetveúj kommenteket lehet hozzáadni
+
+### **PROFILES** (only admin)
+* kilistázza az összes regisztrált felhasználót
+* a listábanlátszik a felhasználó neve, a képe (caff file), illetve 3 gomb
+  * Törlés : felhasználó törlése
+  * Módosítás : felhasználó módosítása -> átnavigál az edit_user-re
+
+### **EDIT_PROFILE**
+* felhasználó adatainak módosítása
+* input elemek
+* submit -> mentés
+* cancel vissza a PROFILES-ra
