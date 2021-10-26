@@ -1,6 +1,6 @@
 # Models
 
-## Profile
+### Profile
 
 * id : long
 * nickname: string
@@ -9,7 +9,7 @@
 * password : string
 * admin : bool
 
-## Image
+### Image
 
 * id : long
 * name : string
@@ -18,7 +18,7 @@
 * created_at : date
 * comments : Array[Comment]
 
-## Comment
+### Comment
 
 * id : long
 * comment : string
@@ -27,7 +27,7 @@
 
 # Frontend
 
-## **Pages:**
+### **Pages:**
 
 * home
 * login
@@ -37,14 +37,14 @@
 * edit profiles (only admin)
 
 
-## **NAVBAR és SLIDEBAR:** 
+### **NAVBAR és SLIDEBAR:** 
 * egy navbar felül és egy slidebar oldalt. 
 * az oldalsó elemen lehet változtatni az oldalak közül, oldalsó slidebar-on megjelenik: Home, Upload
 * a felső bar tartalmazz egy keresési inputot, jobb oldalt egy felhasználói profilképpel és a bejelentkezett felhasználó nevével.
 * ha nincs bejelentkezve a navbar jobb oldalán egy sign in / sing up gomdok vannak. Kattintással elnavigál a megfelelő oldalra. Bejelentkezés után jobb oldalt a porfilkép és a felhasználó neve jelenik meg.
 * oldalsó slidebar-on az edit profiles page csak az adminnak jelenik meg
 
-## **HOME**
+### **HOME**
 * képek böngészése
 * egy grid van implementálva, a caff-ok egy egy kártyába vannak beleültetve, amelyeket megjelenít az oldal
 * egy egy kártyán látszik a maga caff animáció, a neve, a feltötő neve
@@ -54,21 +54,21 @@
 * az add comment gomb megnyomásával átnavigál minket a kép oldalára (add comment to caff)
 * a delete gomb megnyomásával törlödik a kép
 
-## **UPLOAD**
+### **UPLOAD**
 * Kép feltöltése
 * meg lehet adni a kép nevét
 * fel lehet tölteni a képet
 * submit gombbal bekerül az adatbázisba a kép
 * cancel gombbal visszanavigál a home page-re
 
-## login
+### login
 * a felhasználó bejelentkezése
 * felhasználó név
 * jelszó
 * submit -> bejelentkezés
 * cancel vissza a home-ra
 
-## register
+### register
 * a felhasználó regisztrációja
 * felhasználó név
 * teljes név
