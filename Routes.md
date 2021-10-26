@@ -6,7 +6,12 @@
 | PUT        | /images/edit/{imageid} | update image details by id  |
 | DELETE | /images/del/{imageid} | delete image by id  |
 | | | |
-| GET | /image/imageid/comment | list of comments of image by id |
-| POST | /image/imageid/_commentid | add new comment |
+| GET | /images/{imageid}/comments | list of comments of image by id |
+| POST | /images/{imageid}/comments/new | add new comment |
+| DELET | /images/{imageid}/comments/del/{commentid} | delete comment by id |
 | | | |
 | GET | /profiles | list of profiles |
+| GET | /profiles/{profileid} | profile by id |
+| POST | /profiles/new | add new profile |
+| PUT | /profiles/edit/{profileid} | update profile by id |
+| DELETE | /profiles/del/{profileid} | delete profile by id |
