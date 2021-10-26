@@ -14,8 +14,8 @@
 * id : long
 * name : string
 * caff_file : caff
+* created_by : Profile
 * created_at : date
-* updated_at : date
 * comments : Array[Comment]
 
 ## Comment
