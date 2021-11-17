@@ -2,29 +2,27 @@
 
 ### Profile
 
-* id : long
-* nickname: string
-* fullname: string
-* email : string
-* password : string
-* profile_picture : caff
-* admin : bool
+* id : long   -> BE
+* email : string   -> FE
+* password : string  -> FE
+* admin : bool  -> BE (hard code admin: email: admin@admin.com ; pw: password)
 
 ### Image
 
-* id : long
-* name : string
-* caff_file : caff
-* created_by : Profile
-* created_at : date
-* comments : Array[Comment]
+* id : long  -> BE
+* name : string  -> FE
+* caff_file : string -> FE (BE preview képet eltárolja, csak egy link a db-ben a frontend ezt a linket hívja) 
+* uploaded_by : Profile -> FE
+* created_by : string -> Parser
+* created_at : date -> Parser
+* comments : Array[Comment] -> FE
 
 ### Comment
 
-* id : long
-* comment : string
-* created_by : Profile
-* created_at : date
+* id : long  -> BE
+* comment : string  -> FE
+* created_by : Profile -> FE
+* created_at : date -> BE
 
 # Frontend
 
