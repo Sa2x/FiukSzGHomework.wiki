@@ -12,6 +12,9 @@
 | | | |
 | GET | /profiles | list of profiles |
 | GET | /profiles/{profileid} | profile by id |
-| POST | /profiles/new | add new profile |
 | PUT | /profiles/edit/{profileid} | update profile by id |
 | DELETE | /profiles/del/{profileid} | delete profile by id |
+| | | |
+| POST | /login | login | 
+| POST | /register| register | 
+| POST | /logout | logout | 
