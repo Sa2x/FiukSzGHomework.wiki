@@ -26,6 +26,9 @@
 
 # Frontend
 
+Home screen: regisztráció (/user/register) és bejelentkezés(/user/login), illetve kell majd ehhez egy logout (/user/logout)
+Home screen: összes image
+
 ### **Pages:**
 
 * home
