@@ -1,5 +1,5 @@
 # **Parser**
-A parsert C++ kódban valósítottuk meg. Annak forráskódja a következő mappában található: [parser](https://github.com/Sa2x/FiukSzGHomework/tree/master/caffparser)
+A parsert C++ kódban valósítottuk meg. Annak forráskódja a következő mappában található: [parser kód](https://github.com/Sa2x/FiukSzGHomework/tree/master/caffparser)
 
 A parser működése és annak dokumentálása a következő oldalon lett megvalósítva: [Parser dokumentáció](https://github.com/Sa2x/FiukSzGHomework/wiki/03_Parser-dokument%C3%A1ci%C3%B3)
 
