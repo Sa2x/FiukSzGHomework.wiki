@@ -4,8 +4,6 @@ A parsert C++ kódban valósítottuk meg. Annak forráskódja a következő mapp
 A parser működése és annak dokumentálása a következő oldalon lett megvalósítva: [Parser dokumentáció](https://github.com/Sa2x/FiukSzGHomework/wiki/03_Parser-dokument%C3%A1ci%C3%B3)
 
 ## A parser tesztelése
-A parser tesztelése a következő módon lett megvalósítva: **TODO!**
-
 A parserben a következő validációk hogyan lettek megvalósítva: **TODO!**
 * Beolvasásnál van-e adat, túl sok-e az adat (legalább egyik) (1p)
 * Szemantikai ellenőrzések (magic, blokk ID-k) (2p)
