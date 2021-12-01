@@ -19,6 +19,6 @@ A megfelelő működés teszteléséhez a rendszer komponenseit statikusan az In
 
   ![main.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/main_cpp.PNG)
 
-Ahogy az Infer logokon is látszik, komoly probléma a statikus analízis során nem keletkezett. Az eszköz kettő hibát talált a CaffParser.cpp fájlban, ahol a függvényívások eredményei változókba kerültek tárolásra, amelyekkel aztán a külső függvény módosítás nélkül vissza is tért. Ezt ugyan az Infer hibának jelzi, valójában a helyes működés szempontjából nincs hatása, a változóba kiemelés az olvashatóságot segíti.
+Ahogy az Infer logokon is látszik, komoly probléma a statikus analízis során nem keletkezett. Az eszköz kettő hibát talált a CaffParser.cpp fájlban, ahol a függvényívások eredményei változókba kerültek tárolásra, amelyekkel aztán a külső függvény módosítás nélkül vissza is tért. Ezt ugyan az Infer hibának jelzi, valójában a helyes működés szempontjából nincs jelentősége, a változóba kiemelés az olvashatóságot segíti.
 
 ### Valgrind:
