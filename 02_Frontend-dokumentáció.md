@@ -1,21 +1,42 @@
 # A frontend felépítése
-A frontend szerkezetét az alábbi mappastruktúrába csoportosítottuk az egyes funkcionalitások alapján:
-* A bejelentkezéshez, authentikációhoz és backendhez csatlakozó szolgáltatásokat különszerveztük a _services_ mappa alá. 
-* A frontend különböző oldalait külön fájlokba valósítottuk meg, amiket a _pages_ mappa alá helyeztünk. 
-* Az oldalakon megjelenő, stílushoz kapcsolódó komponenseket és vizuális elemeket pedig a _components_ mappa tartalmazza.
+A frontend szerkezetét szétbontottuk az alábbi mappastruktúrára az egyes funkcionalitások alapján:
+* A bejelentkezéshez, authentikációhoz és backendhez csatlakozó szolgáltatásokat különszerveztük a [_services_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/services) mappa alá. 
+* A frontend különböző oldalait külön fájlokba valósítottuk meg, amiket a [_pages_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/pages) mappa alá helyeztünk. 
+* Az oldalakon megjelenő, stílushoz kapcsolódó komponenseket és vizuális elemeket pedig a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappa tartalmazza.
 
-# Frontend
+### A frontend funkcionalitása
+Az alkalmazás frontendjén keresztül a felhasználónak lehetősége van a következő műveletek végrehajtására: 
+* Regisztráció
+* Bejelentkezés (login)
+* Fájl feltöltés
+* Böngészés
+* Komment
+* Fájl letöltés
+* Admin funkciók
+
+A felhasználó számára a különböző funkcionalitások különböző oldalakon érhetőek el, amik között a navigálást az oldalsávban és a fejlécben található navigációs menük segítik. A navigációt segítő komponensek (TopAppBar, LeftSiteDrawer) a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappában találhatóak. 
+
+## **Pages - Oldalak**
+A frontend oldalait tartalmazó kódrészletek a [pages](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/pages) mappában találhatóak. Az alkalmazáshoz a következő oldalak tartoznak:
+* Regisztrációs oldal
+* Bejelentkező oldal
+* Kezdőoldal, (feltöltő oldal, szerkesztési oldal, kommentelési oldal)
+* Felhasználók, felhasználói adatok szerkesztése oldal
+
+
+### Regisztráció
+A regisztráció oldalon a felhasználónak lehetősége van regisztrálni az oldalra a mezők megfelelő kitöltésével. 
+insert register kép here
+
+### Bejelentkezés
+A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a korábban megadott regisztrációs adataival az oldalra. 
+
+Kezdőoldal
+
+
 Home screen: regisztráció (/user/register) és bejelentkezés(/user/login), illetve kell majd ehhez egy logout (/user/logout)
 Home screen: összes image
 
-### **Pages:**
-
-* home
-* login
-* register
-* upload
-* add comment to caff
-* profiles (only admin)
 
 
 ### **NAVBAR és SLIDEBAR:** 
