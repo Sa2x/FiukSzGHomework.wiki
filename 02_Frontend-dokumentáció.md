@@ -38,18 +38,6 @@ A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a kor
 
 **insert bejelentkezős kép here**
 
-
-
-### **HOME**
-* képek böngészése
-* egy grid van implementálva, a caff-ok egy egy kártyába vannak beleültetve, amelyeket megjelenít az oldal
-* egy egy kártyán látszik a maga caff animáció, a neve, a feltötő neve
-* ha felhasználó be van jelentkezve megjelenik 2 gomb a kártyán: egy download és egy add comment
-* az adminank megjelenik plusz 1 gomb: delete
-* a download gomb megnyomásával letöltötödik a kép
-* az add comment gomb megnyomásával átnavigál minket a kép oldalára (add comment to caff)
-* a delete gomb megnyomásával törlödik a kép
-
 ### Kezdőoldal
 Sikeres bejelentkezést követően a felhasználót a rendszer a kezdőoldal képernyőre navigálja. A kezdőoldalon a felhasználónak lehetősége van böngészni a képfájlok között, amik külön kártyákon kerülnek megjelenítésre, egy négyzetes elosztású listában. Az egyes kártyákon szerepel a képfájl neve, valamint annak tulajdonosa is. Bejelentkezést követően a felhasználók számára a kártyákon elérhetővé válik a letöltés és az új komment hozzáadása funkciógomb. A letöltés funkciógombra való kattintás hatására a képfájl letöltődik, az új komment hozzáadása funkciógombbal pedig a rendszer a képfájl részletének oldalára navigálja a felhasználót, ahol lehetősége adódik komment írására. 
 Az admin jogosultsággal rendelkező felhasználók számára a kártyákon szerepel a képfájlhoz tartozó törlés gomb is, ami kattintás hatására törli a kijelölt képfájlt.
@@ -58,9 +46,8 @@ A kezdőoldal forráskódja a [HomePage.js](https://github.com/Sa2x/FiukSzGHomew
 
 **insert kezdőképernyős kép here**
 
-
 ### Felhasználók kezelése oldal
-A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a korábban megadott regisztrációs adataival az oldalra. A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
+A felhasználók oldalon a felhasználó megtekintheti a saját adatait és profilját.  A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
 
 
 ### **NAVBAR és SLIDEBAR:** 
@@ -77,26 +64,8 @@ A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a kor
 * submit gombbal bekerül az adatbázisba a kép
 * cancel gombbal visszanavigál a home page-re
 
-### **LOGIN**
-* a felhasználó bejelentkezése
-* felhasználó név
-* jelszó
-* submit -> bejelentkezés
-* cancel vissza a home-ra
-
-
-### **ADD_COMMENT**
-* megnyitja a kép adatlapját
-* alul felsorolja a kommenteket, illetveúj kommenteket lehet hozzáadni
-
 ### **PROFILES** (only admin)
 * kilistázza az összes regisztrált felhasználót
 * a listábanlátszik a felhasználó neve, a képe (caff file), illetve 3 gomb
   * Törlés : felhasználó törlése
   * Módosítás : felhasználó módosítása -> átnavigál az edit_user-re
-
-### **EDIT_PROFILE**
-* felhasználó adatainak módosítása
-* input elemek
-* submit -> mentés
-* cancel vissza a PROFILES-ra
