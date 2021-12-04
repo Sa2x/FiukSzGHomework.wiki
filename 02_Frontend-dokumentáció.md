@@ -45,8 +45,16 @@ A kezdőlap forráskódja a [HomePage.js](https://github.com/Sa2x/FiukSzGHomewor
 
 ![Kezdőlap](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/kezdolap.png)
 
+
+### **PROFILES** (only admin)
+* kilistázza az összes regisztrált felhasználót
+* a listábanlátszik a felhasználó neve, a képe (caff file), illetve 3 gomb
+  * Törlés : felhasználó törlése
+  * Módosítás : felhasználó módosítása -> átnavigál az edit_user-re
+
+
 ### Felhasználók oldal
-A felhasználók oldalon a felhasználó megtekintheti a saját adatait és profilját.  A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
+A felhasználók oldal kizárólag az admin jogosultsággal rendelkező felhasználók számára érthető el. Az admin felhasználók megtekinthetik az oldalra regisztrált felhasználókat és módosíthatják azok email címét, valamint az adott felhasználóhoz tartozó fiók törlésére is lehetőségük van.  A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
 
 ![Felhasználók](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/users.png)
 
@@ -71,9 +79,3 @@ A felhasználók oldalon a felhasználó megtekintheti a saját adatait és prof
 * fel lehet tölteni a képet
 * submit gombbal bekerül az adatbázisba a kép
 * cancel gombbal visszanavigál a home page-re
-
-### **PROFILES** (only admin)
-* kilistázza az összes regisztrált felhasználót
-* a listábanlátszik a felhasználó neve, a képe (caff file), illetve 3 gomb
-  * Törlés : felhasználó törlése
-  * Módosítás : felhasználó módosítása -> átnavigál az edit_user-re
