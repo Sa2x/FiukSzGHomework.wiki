@@ -1,31 +1,10 @@
-# Models
-
-### Profile
-
-* id : long   -> BE
-* email : string   -> FE
-* password : string  -> FE
-* admin : bool  -> BE (hard code admin: email: admin@admin.com ; pw: password)
-
-### Image
-
-* id : long  -> BE
-* name : string  -> FE
-* caff_file : string -> FE (BE preview képet eltárolja, csak egy link a db-ben a frontend ezt a linket hívja) 
-* uploaded_by : Profile -> FE
-* created_by : string -> Parser
-* created_at : date -> Parser
-* comments : Array[Comment] -> FE
-
-### Comment
-
-* id : long  -> BE
-* comment : string  -> FE
-* created_by : Profile -> FE
-* created_at : date -> BE
+# A frontend felépítése
+A frontend szerkezetét az alábbi mappastruktúrába csoportosítottuk az egyes funkcionalitások alapján:
+* A bejelentkezéshez, authentikációhoz és backendhez csatlakozó szolgáltatásokat különszerveztük a _services_ mappa alá. 
+* A frontend különböző oldalait külön fájlokba valósítottuk meg, amiket a _pages_ mappa alá helyeztünk. 
+* Az oldalakon megjelenő, stílushoz kapcsolódó komponenseket és vizuális elemeket pedig a _components_ mappa tartalmazza.
 
 # Frontend
-
 Home screen: regisztráció (/user/register) és bejelentkezés(/user/login), illetve kell majd ehhez egy logout (/user/logout)
 Home screen: összes image
 
