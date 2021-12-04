@@ -25,26 +25,20 @@ A frontend oldalait tartalmazó kódrészletek a [pages](https://github.com/Sa2x
 
 
 ### Regisztráció
-A regisztráció oldalon a felhasználónak lehetősége van regisztrálni az oldalra a mezők megfelelő kitöltésével. 
-insert register kép here
+A regisztráció oldalon a felhasználónak lehetősége van regisztrálni az oldalra a mezők megfelelő kitöltésével. A kitöltött adatoknak meg kell felelnie a mezők validációjának. Az adatok kitöltésének helyességéről az oldal tájékoztatja a felhasználót.
+
+**insert register kép here**
+
+A regisztráció forráskódja a [RegisterPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/RegisterPage.js) fájlban található.
+
 
 ### Bejelentkezés
-A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a korábban megadott regisztrációs adataival az oldalra. 
-
-Kezdőoldal
+A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a korábban megadott regisztrációs adataival az oldalra. A bejelentkezés során megadott adatoknak meg kell felelnie a mezők validációjának. Az adatok kitöltésének helyességéről az oldal a Bejelentkezés gombra való kattintás hatására tájékoztatja a felhasználót. A bejelentkezés forráskódja a [LoginPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/LoginPage.js) fájlban található.
 
 
-Home screen: regisztráció (/user/register) és bejelentkezés(/user/login), illetve kell majd ehhez egy logout (/user/logout)
-Home screen: összes image
+**insert bejelentkezős kép here**
 
 
-
-### **NAVBAR és SLIDEBAR:** 
-* egy navbar felül és egy slidebar oldalt. 
-* az oldalsó elemen lehet változtatni az oldalak közül, oldalsó slidebar-on megjelenik: Home, Upload
-* a felső bar tartalmazz egy keresési inputot, jobb oldalt egy felhasználói profilképpel és a bejelentkezett felhasználó nevével.
-* ha nincs bejelentkezve a navbar jobb oldalán egy sign in / sing up gomdok vannak. Kattintással elnavigál a megfelelő oldalra. Bejelentkezés után jobb oldalt a porfilkép és a felhasználó neve jelenik meg.
-* oldalsó slidebar-on az edit profiles page csak az adminnak jelenik meg
 
 ### **HOME**
 * képek böngészése
@@ -55,6 +49,26 @@ Home screen: összes image
 * a download gomb megnyomásával letöltötödik a kép
 * az add comment gomb megnyomásával átnavigál minket a kép oldalára (add comment to caff)
 * a delete gomb megnyomásával törlödik a kép
+
+### Kezdőoldal
+Sikeres bejelentkezést követően a felhasználót a rendszer a kezdőoldal képernyőre navigálja. A kezdőoldalon a felhasználónak lehetősége van böngészni a képfájlok között, amik külön kártyákon kerülnek megjelenítésre, egy négyzetes elosztású listában. Az egyes kártyákon szerepel a képfájl neve, valamint annak tulajdonosa is. Bejelentkezést követően a felhasználók számára a kártyákon elérhetővé válik a letöltés és az új komment hozzáadása funkciógomb. A letöltés funkciógombra való kattintás hatására a képfájl letöltődik, az új komment hozzáadása funkciógombbal pedig a rendszer a képfájl részletének oldalára navigálja a felhasználót, ahol lehetősége adódik komment írására. 
+Az admin jogosultsággal rendelkező felhasználók számára a kártyákon szerepel a képfájlhoz tartozó törlés gomb is, ami kattintás hatására törli a kijelölt képfájlt.
+
+A kezdőoldal forráskódja a [HomePage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/HomePage.js) fájlban található.
+
+**insert kezdőképernyős kép here**
+
+
+### Felhasználók kezelése oldal
+A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a korábban megadott regisztrációs adataival az oldalra. A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
+
+
+### **NAVBAR és SLIDEBAR:** 
+* egy navbar felül és egy slidebar oldalt. 
+* az oldalsó elemen lehet változtatni az oldalak közül, oldalsó slidebar-on megjelenik: Home, Upload
+* a felső bar tartalmazz egy keresési inputot, jobb oldalt egy felhasználói profilképpel és a bejelentkezett felhasználó nevével.
+* ha nincs bejelentkezve a navbar jobb oldalán egy sign in / sing up gomdok vannak. Kattintással elnavigál a megfelelő oldalra. Bejelentkezés után jobb oldalt a porfilkép és a felhasználó neve jelenik meg.
+* oldalsó slidebar-on az edit profiles page csak az adminnak jelenik meg
 
 ### **UPLOAD**
 * Kép feltöltése
@@ -70,14 +84,6 @@ Home screen: összes image
 * submit -> bejelentkezés
 * cancel vissza a home-ra
 
-### **REGISTER**
-* a felhasználó regisztrációja
-* felhasználó név
-* teljes név
-* jelszó
-* jelszó megerősítés
-* submit -> regisztráció
-* cancel vissza a home-ra
 
 ### **ADD_COMMENT**
 * megnyitja a kép adatlapját
