@@ -18,3 +18,30 @@
 | POST | /login | login | 
 | POST | /register| register | 
 | POST | /logout | logout | 
+
+
+## Models
+
+### Profile
+
+* id : long   -> BE
+* email : string   -> FE
+* password : string  -> FE
+* admin : bool  -> BE (hard code admin: email: admin@admin.com ; pw: password)
+
+### Image
+
+* id : long  -> BE
+* name : string  -> FE
+* caff_file : string -> FE (BE preview képet eltárolja, csak egy link a db-ben a frontend ezt a linket hívja) 
+* uploaded_by : Profile -> FE
+* created_by : string -> Parser
+* created_at : date -> Parser
+* comments : Array[Comment] -> FE
+
+### Comment
+
+* id : long  -> BE
+* comment : string  -> FE
+* created_by : Profile -> FE
+* created_at : date -> BE
