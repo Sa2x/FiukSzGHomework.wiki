@@ -20,14 +20,14 @@ A felhasználó számára a különböző funkcionalitások különböző oldala
 A frontend oldalait tartalmazó kódrészletek a [pages](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/pages) mappában találhatóak. Az alkalmazáshoz a következő oldalak tartoznak:
 * Regisztrációs oldal
 * Bejelentkező oldal
-* Kezdőoldal, (feltöltő oldal, szerkesztési oldal, kommentelési oldal)
+* Kezdőlap, (feltöltő oldal, szerkesztési oldal, kommentelési oldal)
 * Felhasználók, felhasználói adatok szerkesztése oldal
 
 
 ### Regisztráció
 A regisztráció oldalon a felhasználónak lehetősége van regisztrálni az oldalra a mezők megfelelő kitöltésével. A kitöltött adatoknak meg kell felelnie a mezők validációjának. Az adatok kitöltésének helyességéről az oldal tájékoztatja a felhasználót.
 
-**insert register kép here**
+![Registration](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/register.png)
 
 A regisztráció forráskódja a [RegisterPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/RegisterPage.js) fájlban található.
 
@@ -36,19 +36,25 @@ A regisztráció forráskódja a [RegisterPage.js](https://github.com/Sa2x/FiukS
 A bejelentkezés oldalon a felhasználónak lehetősége van bejelentkezni a korábban megadott regisztrációs adataival az oldalra. A bejelentkezés során megadott adatoknak meg kell felelnie a mezők validációjának. Az adatok kitöltésének helyességéről az oldal a Bejelentkezés gombra való kattintás hatására tájékoztatja a felhasználót. A bejelentkezés forráskódja a [LoginPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/LoginPage.js) fájlban található.
 
 
-**insert bejelentkezős kép here**
-
-### Kezdőoldal
-Sikeres bejelentkezést követően a felhasználót a rendszer a kezdőoldal képernyőre navigálja. A kezdőoldalon a felhasználónak lehetősége van böngészni a képfájlok között, amik külön kártyákon kerülnek megjelenítésre, egy négyzetes elosztású listában. Az egyes kártyákon szerepel a képfájl neve, valamint annak tulajdonosa is. Bejelentkezést követően a felhasználók számára a kártyákon elérhetővé válik a letöltés és az új komment hozzáadása funkciógomb. A letöltés funkciógombra való kattintás hatására a képfájl letöltődik, az új komment hozzáadása funkciógombbal pedig a rendszer a képfájl részletének oldalára navigálja a felhasználót, ahol lehetősége adódik komment írására. 
+![Bejelentkezés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/login.png)
+### Kezdőlap
+Sikeres bejelentkezést követően a felhasználót a rendszer a kezdőlap képernyőre navigálja. A kezdőlap a felhasználónak lehetősége van böngészni a képfájlok között, amik külön kártyákon kerülnek megjelenítésre, egy négyzetes elosztású listában. Az egyes kártyákon szerepel a képfájl neve, valamint annak tulajdonosa is. Bejelentkezést követően a felhasználók számára a kártyákon elérhetővé válik a letöltés és az új komment hozzáadása funkciógomb. A letöltés funkciógombra való kattintás hatására a képfájl letöltődik, az új komment hozzáadása funkciógombbal pedig a rendszer a képfájl részletének oldalára navigálja a felhasználót, ahol lehetősége adódik komment írására. 
 Az admin jogosultsággal rendelkező felhasználók számára a kártyákon szerepel a képfájlhoz tartozó törlés gomb is, ami kattintás hatására törli a kijelölt képfájlt.
 
-A kezdőoldal forráskódja a [HomePage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/HomePage.js) fájlban található.
+A kezdőlap forráskódja a [HomePage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/HomePage.js) fájlban található.
 
-**insert kezdőképernyős kép here**
+![Kezdőlap](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/kezdolap.png)
 
-### Felhasználók kezelése oldal
+### Felhasználók oldal
 A felhasználók oldalon a felhasználó megtekintheti a saját adatait és profilját.  A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
 
+![Felhasználók](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/users.png)
+
+
+### Felhasználók szerkesztése oldal
+A felhasználók oldalon a felhasználó megtekintheti a saját adatait és profilját.  A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
+
+![Felhasználók szerkesztése](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/admin_user_modify.png)
 
 ### **NAVBAR és SLIDEBAR:** 
 * egy navbar felül és egy slidebar oldalt. 
@@ -58,6 +64,8 @@ A felhasználók oldalon a felhasználó megtekintheti a saját adatait és prof
 * oldalsó slidebar-on az edit profiles page csak az adminnak jelenik meg
 
 ### **UPLOAD**
+![Feltöltés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/upload.png)
+
 * Kép feltöltése
 * meg lehet adni a kép nevét
 * fel lehet tölteni a képet
