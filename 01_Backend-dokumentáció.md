@@ -81,7 +81,10 @@ Az API által távolról is elérhető végpontok helyes működéséről többe
 
 ### Unit tesztek
 Az alkalmazás szerver oldali tesztelését először Unit tesztekkel kezdtük, a teszteket a Controller osztályok helyes működésére alapoztuk. A tesztelési fájlok megtalálhatóak a backend [tesztek](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/test/java/szgbizt/fiuk/backend) mappájában.
-A unit tesztelés összegzése megtalálható: [Unit tesztek összegzése](https://github.com/Sa2x/FiukSzGHomework/wiki/HF2-tesztel%C3%A9s#backend)
+
+A backend unit teszteléséhez a UserController és a WebShopController osztályokhoz összesen 28 test-case készült. A tesztek a controller osztályok által megvalósított metódusok helyes működését tesztelték, a lehető legátláthatóbb tesztesetek segítségével. A tesztek első lefutása során néhány hibát jeleztek, ezek kijavítása egyszerű volt, keletkezésük kisebb működésbeli hibákból adódtak. A tesztek továbbá felfedték, hogy a JPA egymásba ágyazott objektumstrukturája nem hibátlan, de a program működését ez nem befolyásolja. 
+
+![unit_test_log](https://github.com/Sa2x/FiukSzGHomework/blob/master/test_logs/infer_logs/unit_test.png)
 
 ### Integrációs rendszerteszt 
 Miután a Unit tesztek sikeresen végbementek, a rendszer integrált, teljes működéséről szerettünk volna megbizonyosodni, ezért integrációs teszteket futtattunk a rendszer elemei között.  
