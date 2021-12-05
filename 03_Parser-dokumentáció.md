@@ -1,5 +1,14 @@
-# A CAFF Parser dokumentációja
-A CAFF Parser struktúrája a következőképp épül fel: 
+# A CAFF parser dokumentációja
+A CAFF parser komponens valósítja meg a rendszer szempontjából a CAFF kiterjesztésű fájlok kezelését. A parser segítségével képesek vagyunk feldolgozni byte-onként a kapott adatokat, ezeket pedig megkonstruálni úgy, hogy vizuálisan megjeleníthető képfájlaink legyenek.
+A parser forráskódja megtalálható a [parser kód](https://github.com/Sa2x/FiukSzGHomework/tree/master/caffparser) github mappában. 
+
+### A Caff parser felépítését a következőképp bontottuk szét:
+* caff.h
+* caffparser.cpp
+* ciff.cpp
+* main.cpp
+
+
 ## Caff.h (Caff osztály)
 A Caff kiterjesztésű fájlok alapstruktúrája és azok szükséges adattagjainak felépítése.
 
@@ -29,11 +38,8 @@ A Caff kiterjesztésű fájlok alapstruktúrája és azok szükséges adattagjai
 Ezzel a parserral rengeteg meta adatot gyűjtünk ki és rendszerezünk és hozzá a képek pixeleit( byte sorban) és ezt küldjük ki a Java alkalmazásnak, ami majd ezt az információt kezeli és feldolgozza.
 
 
-Tesztelés
-# Tesztelés
-A megfelelő működés teszteléséhez a rendszer komponenseit statikusan az Infer eszközzel, dinamikusan pedig unit tesztekkel, vagy egyéb dinamikus keretrendszerekkel ellenőrizzük.
-
-## Parser:
+## A parser tesztelése
+A parser megfelelő működéséről tesztekkel bizonyosodtunk meg. A rendszer komponenseit statikusan az Infer eszközzel, dinamikusan pedig unit tesztekkel, vagy egyéb dinamikus keretrendszerekkel ellenőrizzük.
 ### Infer:
 * Caff.cpp
 
@@ -52,9 +58,3 @@ A megfelelő működés teszteléséhez a rendszer komponenseit statikusan az In
   ![main.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/main_cpp.PNG)
 
 Ahogy az Infer logokon is látszik, komoly probléma a statikus analízis során nem keletkezett. Az eszköz kettő hibát talált a CaffParser.cpp fájlban, ahol a függvényívások eredményei változókba kerültek tárolásra, amelyekkel aztán a külső függvény módosítás nélkül vissza is tért. Ezt ugyan az Infer hibának jelzi, valójában a helyes működés szempontjából nincs jelentősége, a változóba kiemelés az olvashatóságot segíti.
-
-### Valgrind:
-
-* Beolvasásnál van-e adat, túl sok-e az adat (legalább egyik) (1p)
-* Szemantikai ellenőrzések (magic, blokk ID-k) (2p)
-* Struktúrális ellenőrzések (melyik blokkból mennyit olvastunk be, hossz mezők) (2p)
