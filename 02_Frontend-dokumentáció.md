@@ -31,7 +31,6 @@ A bejelentkezést követően a navigációs sávon megjelenik a bejelentkezett f
 
 **Oldalsó menü**
 Az menüben található menüelemek segítségével a felhasználónak lehetősége van a különböző oldalak közötti navigálásra. A menüben szerepel a Home (Kezdőlap) és az Upload (Feltöltés) menüelem is. A Home funkciógombra való kattintással a felhasználót a rendszer a kezdőlap felületre, az Upload funkciógombra való kattintás hatására pedig a Feltöltést felületre. 
-A Users menüpont kizárólag adminisztrátori jogosultsággal látható és érhető el a felhasználók számára.
 
 A navigációs komponensek (TopAppBar, LeftSiteDrawer) forráskódja a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappában találhatóak. 
 
@@ -96,7 +95,7 @@ Az Upload menüelem kiválasztását követően a rendszer a felhasználót az U
 ![Feltöltés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/upload.png)
 
 ### Felhasználók oldal
-A felhasználók (Users) oldal kizárólag az **adminisztrátor jogosultsággal** rendelkező felhasználók számára érthető el. Az admin felhasználók számára az oldalon kilistázásra kerülnek a rendszerbe regisztrált felhasználók. Az egyes felhasználói fiókok szerkesztésére és törlésére a kártyán szereplő szerkesztés, valamint törlés ikonra való kattintással van lehetőség. 
+A felhasználók (Users) oldal elérhető az összes felhasználó számára, azonban annak funkcionalitása kizárólag az **adminisztrátor jogosultsággal** használható. Az oldalon kilistázásra kerülnek a rendszerbe regisztrált felhasználók. Az egyes felhasználói fiókok szerkesztésére és törlésére a kártyán szereplő szerkesztés, valamint törlés ikonra való kattintással van lehetőség. 
 ![Users](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/users.png)
 
 A módosítás funkciógombra kattintva a rendszer átnavigál a felhasználóhoz tartozó szerkesztés oldalra, ahol az adminisztrátornak lehetősége van megváltoztatni az adott felhasználói fiókhoz tartozó email címet. 
