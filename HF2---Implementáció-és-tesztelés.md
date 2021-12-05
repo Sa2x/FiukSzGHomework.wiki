@@ -25,3 +25,7 @@ Az alkalmazás frontendjét React segítségével valósítottuk meg. A Frontend
 
 A frontend dokumentációja a következő oldalon található: [Frontend dokumentáció](https://github.com/Sa2x/FiukSzGHomework/wiki/02_Frontend-dokument%C3%A1ci%C3%B3)
 
+
+### A frontend tesztelése
+A frontend tesztelésére vonatkozó információk a frontendhez tartozó dokumentációs oldalon találhatóak: [Frontend tesztelése](https://github.com/Sa2x/FiukSzGHomework/wiki/02_Frontend-dokument%C3%A1ci%C3%B3)
+
