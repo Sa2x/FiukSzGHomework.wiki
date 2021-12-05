@@ -125,10 +125,31 @@ A bejelentkezés felületen a felhasználó helyesen tölti ki a kötelező mez�
 **Sikertelen bejelentkezés**
 A bejelentkezés felületen a felhasználó helytelenül tölti ki a kötelező mezőket, majd a Submit gombra való kattintás hatására a rendszer egy üzenetben tájékoztatja a felhasználót a bejelentkezés sikertelenségéről. A felhasználó bejelentkezése sikertelen. 
 
-
-**Oldalak elérése**
+**Oldalakhoz tartozó jogosultságok 1**
 A bejelentkezést követően a felhasználó számára elérhetőek a következő oldalak: Kezdőlap, Feltöltés. 
 
+**Oldalakhoz tartozó jogosultságok 2**
+A bejelentkezést követően a felhasználó számára nem elérhető a következő oldal: Felhasználók
 
+**Oldalakhoz tartozó jogosultságok 3**
+A bejelentkezést követően az adminisztrátor jogosultsággal rendelkező felhasználó számára elérhető a következő oldal: Felhasználók
+
+**CAFF feltöltése**
+A bejelentkezést követően a felhasználó az Upload oldalon képes CAFF fájlt feltölteni. 
+
+**Képek böngészése**
+A bejelentkezést követően a felhasználó a Kezdőlap oldalon képes a rendszerben szereplő CAFF fájlok böngészésére a kereső mező segítségével.
+
+**Képek letöltése**
+A bejelentkezést követően a felhasználó a Kezdőlap oldalon képes a rendszerben szereplő CAFF fájlok letöltésére a letöltés ikon segítségével.
+
+**Hozzászólás írása**
+A bejelentkezést követően a felhasználó a Kezdőlap oldalon képes a rendszerben szereplő CAFF fájlokhoz megjegyzés fűzésére.
+
+**Felhasználók módosítása**
+A bejelentkezést követően az adminisztrátor jogosultságú felhasználó képes a Felhasználók oldalon a felhasználók adatainak módosítására. 
+
+**Felhasználók törlése**
+A bejelentkezést követően az adminisztrátor jogosultságú felhasználó képes a Felhasználók oldalon a felhasználók törlésére. 
 
 
