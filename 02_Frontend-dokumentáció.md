@@ -1,28 +1,50 @@
-# A frontend felépítése
-A frontend szerkezetét szétbontottuk az alábbi mappastruktúrára az egyes funkcionalitások alapján:
+# A frontend (felhasználói) felület dokumentációja
+A felhasználói felület segítségével a felhasználónak lehetősége van a weboldalon a következő műveletek végrehajtására:
+* Regisztráció
+* Bejelentkezés
+* CAFF fájl feltöltése
+* Böngészés a feltöltött CAFF fájlok között
+  * Keresés funkció
+* Megjegyzés írása a kiválasztott CAFF fájlhoz
+* CAFF fájl letöltése
+* Adminisztrátori jogosultsággal járó kiegészítő funkciók
+  * Képfájl törlése
+  * Felhasználói profil módosítása
+  * Felhasználói profil törlése
+
+
+### A frontend felépítése
+A frontend szerkezetét az alábbi mappastruktúrára bontottuk szét, az egyes funkcionalitások alapján:
 * A bejelentkezéshez, authentikációhoz és backendhez csatlakozó szolgáltatásokat különszerveztük a [_services_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/services) mappa alá. 
 * A frontend különböző oldalait külön fájlokba valósítottuk meg, amiket a [_pages_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/pages) mappa alá helyeztünk. 
 * Az oldalakon megjelenő, stílushoz kapcsolódó komponenseket és vizuális elemeket pedig a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappa tartalmazza.
 
-### A frontend funkcionalitása
-Az alkalmazás frontendjén keresztül a felhasználónak lehetősége van a következő műveletek végrehajtására: 
-* Regisztráció
-* Bejelentkezés (login)
-* Fájl feltöltés
-* Böngészés
-* Komment
-* Fájl letöltés
-* Admin funkciók
-
-A felhasználó számára a különböző funkcionalitások különböző oldalakon érhetőek el, amik között a navigálást az oldalsávban és a fejlécben található navigációs menük segítik. A navigációt segítő komponensek (TopAppBar, LeftSiteDrawer) a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappában találhatóak. 
 
 ## **Pages - Oldalak**
-A frontend oldalait tartalmazó kódrészletek a [pages](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/pages) mappában találhatóak. Az alkalmazáshoz a következő oldalak tartoznak:
+A felhasználó számára elérhető funkcionalitások különböző oldalakon találhatóak. Az oldalak közötti navigálást az oldalsávban és a fejlécben található navigációs sávok segítik a felhasználó számára.
+
+### Navigációt segítő menük
+A weboldal tetején egy navigációs sáv, míg az alkalmazás bal szélén egy oldalsó menüsáv található. 
+**Navigációs sáv**
+Amennyiben a felhasználó még nem rendelkezik fiókkal, tehát nincs regisztrálva vagy bejelentkezve az alkalmazásba, úgy számára ezek a funkciók a navigációs sávon található _Register_ és _Login_ funkciógombok segítségével érhetőek el. 
+A bejelentkezést követően a navigációs sávon megjelenik a bejelentkezett felhasználó neve, valamint a _Logout_ funkciógomb és a _Register_ és _Login_ funkciógombok elrejtésre kerülnek. 
+
+**Oldalsó menü**
+Az menüben található menüelemek segítségével a felhasználónak lehetősége van a különböző oldalak közötti navigálásra.
+
+
+* az oldalsó elemen lehet változtatni az oldalak közül, oldalsó slidebar-on megjelenik: Home, Upload
+* oldalsó slidebar-on az edit profiles page csak az adminnak jelenik meg 
+
+Ezek a komponensek (TopAppBar, LeftSiteDrawer) a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappában találhatóak. 
+
+Az alkalmazáshoz a következő oldalak tartoznak:
 * Regisztrációs oldal
 * Bejelentkező oldal
 * Kezdőlap, (feltöltő oldal, szerkesztési oldal, kommentelési oldal)
 * Felhasználók, felhasználói adatok szerkesztése oldal
 
+A oldalak forráskódját tartalmazó fájlok a [pages](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/pages) mappában találhatóak.
 
 ### Regisztráció
 A regisztráció oldalon a felhasználónak lehetősége van regisztrálni az oldalra a mezők megfelelő kitöltésével. A kitöltött adatoknak meg kell felelnie a mezők validációjának. Az adatok kitöltésének helyességéről az oldal tájékoztatja a felhasználót.
@@ -64,12 +86,6 @@ A felhasználók oldalon a felhasználó megtekintheti a saját adatait és prof
 
 ![Felhasználók szerkesztése](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/admin_user_modify.png)
 
-### **NAVBAR és SLIDEBAR:** 
-* egy navbar felül és egy slidebar oldalt. 
-* az oldalsó elemen lehet változtatni az oldalak közül, oldalsó slidebar-on megjelenik: Home, Upload
-* a felső bar tartalmazz egy keresési inputot, jobb oldalt egy felhasználói profilképpel és a bejelentkezett felhasználó nevével.
-* ha nincs bejelentkezve a navbar jobb oldalán egy sign in / sing up gomdok vannak. Kattintással elnavigál a megfelelő oldalra. Bejelentkezés után jobb oldalt a porfilkép és a felhasználó neve jelenik meg.
-* oldalsó slidebar-on az edit profiles page csak az adminnak jelenik meg
 
 ### **UPLOAD**
 ![Feltöltés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/upload.png)
