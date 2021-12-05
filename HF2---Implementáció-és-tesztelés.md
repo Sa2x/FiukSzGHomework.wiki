@@ -4,7 +4,7 @@ A parsert C++ kódban valósítottuk meg. Annak forráskódja a következő mapp
 A parser működése és annak dokumentálása a következő oldalon lett megvalósítva: [Parser dokumentáció](https://github.com/Sa2x/FiukSzGHomework/wiki/03_Parser-dokument%C3%A1ci%C3%B3)
 
 ## A parser tesztelése
-A parser tesztelése a Parser dokumentáció oldalon került megvalósításra: [Parser tesztelése](https://github.com/Sa2x/FiukSzGHomework/wiki/03_Parser-dokument%C3%A1ci%C3%B3)
+A parser tesztelésére vonatkozó információk a parserhez tartozó dokumentációs oldalon található: [Parser tesztelése](https://github.com/Sa2x/FiukSzGHomework/wiki/03_Parser-dokument%C3%A1ci%C3%B3)
 
 # **Backend**
 Az alkalmazás backendjét Spring segítségével valósítottuk meg. A Backend forráskódja a következő mappában található: [TODO, most a parserre mutat](https://github.com/Sa2x/FiukSzGHomework/tree/master/caffparser)
