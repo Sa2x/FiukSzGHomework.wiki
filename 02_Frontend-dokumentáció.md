@@ -87,30 +87,19 @@ A szerkesztés funkciógomb segítségével a felhasználónak lehetősége van 
 
 ![Szerkesztés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/edit%20picture_name.png)
 
-### **PROFILES** (only admin)
-* kilistázza az összes regisztrált felhasználót
-* a listábanlátszik a felhasználó neve, a képe (caff file), illetve 3 gomb
-  * Törlés : felhasználó törlése
-  * Módosítás : felhasználó módosítása -> átnavigál az edit_user-re
+**Törlés**
+A kártyán található törlés ikon segítségével az adminisztrátor jogosultságú felhasználónak lehetősége van képfájlok törlésére. 
 
 
-### Felhasználók oldal
-A felhasználók oldal kizárólag az admin jogosultsággal rendelkező felhasználók számára érthető el. Az admin felhasználók megtekinthetik az oldalra regisztrált felhasználókat és módosíthatják azok email címét, valamint az adott felhasználóhoz tartozó fiók törlésére is lehetőségük van.  A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
-
-![Felhasználók](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/users.png)
-
-
-### Felhasználók szerkesztése oldal
-A felhasználók oldalon a felhasználó megtekintheti a saját adatait és profilját.  A felhasználók kezelése oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
-
-![Felhasználók szerkesztése](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/admin_user_modify.png)
-
-
-### **UPLOAD**
+### Feltöltés
+Az Upload menüelem kiválasztását követően a rendszer a felhasználót az Upload oldalra navigálja. Az oldalon a felhasználónak lehetősége van CAFF fájlok feltöltésére. A feltöltést megelőzően a felhasználónak lehetősége van nevet adni a feltöltendő képfájlnak, a Submit gombra való kattintás hatására pedig a kiválasztott képfájl elmentésre kerül a rendszer adatbázisában. 
 ![Feltöltés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/upload.png)
 
-* Kép feltöltése
-* meg lehet adni a kép nevét
-* fel lehet tölteni a képet
-* submit gombbal bekerül az adatbázisba a kép
-* cancel gombbal visszanavigál a home page-re
+### Felhasználók oldal
+A felhasználók (Users) oldal kizárólag az **adminisztrátor jogosultsággal** rendelkező felhasználók számára érthető el. Az admin felhasználók számára az oldalon kilistázásra kerülnek a rendszerbe regisztrált felhasználók. Az egyes felhasználói fiókok szerkesztésére és törlésére a kártyán szereplő szerkesztés, valamint törlés ikonra való kattintással van lehetőség. 
+![Users](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/users.png)
+
+A módosítás funkciógombra kattintva a rendszer átnavigál a felhasználóhoz tartozó szerkesztés oldalra, ahol az adminisztrátornak lehetősége van megváltoztatni az adott felhasználói fiókhoz tartozó email címet. 
+![Felhasználók szerkesztése](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/admin_user_modify.png)
+
+A felhasználók oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
