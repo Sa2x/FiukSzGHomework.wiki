@@ -81,7 +81,7 @@ Az API által távolról is elérhető végpontok helyes működéséről többe
 
 ### Unit tesztek
 Az alkalmazás szerver oldali tesztelését először Unit tesztekkel kezdtük, a teszteket a Controller osztályok helyes működésére alapoztuk. A tesztelési fájlok megtalálhatóak a backend [tesztek](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/test/java/szgbizt/fiuk/backend) mappájában.
-A unit tesztelés összegzése megtalálható: [Unit tesztek összegzése](https://github.com/Sa2x/FiukSzGHomework/blob/master/test_logs/infer_logs/unit_test.png)
+A unit tesztelés összegzése megtalálható: [Unit tesztek összegzése](https://github.com/Sa2x/FiukSzGHomework/wiki/HF2-tesztel%C3%A9s#backend)
 
 ### Integrációs rendszerteszt 
 Miután a Unit tesztek sikeresen végbementek, a rendszer integrált, teljes működéséről szerettünk volna megbizonyosodni, ezért integrációs teszteket futtattunk a rendszer elemei között.  
