@@ -61,13 +61,31 @@ A bejelentkezés forráskódja a [LoginPage.js](https://github.com/Sa2x/FiukSzGH
 
 
 ### Kezdőlap
-Sikeres bejelentkezést követően a felhasználót a rendszer a kezdőlap képernyőre navigálja. A kezdőlapon a korábban feltöltött képfájlok külön kártyákon kerülnek megjelenítésre, egy négyzetes elosztású listában. Az egyes kártyákon megjelennek a képfájlokhoz tartozó alapinformációk, mint a kép címe, tulajdonosa/szerkesztője, valamint feltöltője. A kártyákon megtalálható a képfájllal kapcsolatos műveletek listája, ami lehetőséget ad a felhasználónak megjegyzés hozzáfűzésére, valamint annak letöltésére. 
-Az adminisztrátor jogosultsággal rendelkező felhasználóknak lehetősége van az adott feltöltések szerkesztésére és törlésére is. 
+Sikeres bejelentkezést követően a felhasználót a rendszer a kezdőlap képernyőre navigálja. A kezdőlapon a korábban feltöltött képfájlok külön kártyákon kerülnek megjelenítésre, egy négyzetes elosztású listában. Az egyes kártyákon megjelennek a képfájlokhoz tartozó alapinformációk, mint a _**kép címe**_, _**tulajdonosa/szerkesztője**_, valamint _**feltöltője**_. A kártyákon megtalálható a képfájllal kapcsolatos műveletek listája, ami lehetőséget ad a felhasználónak _**megjegyzés hozzáfűzésére**_, valamint annak _**letöltésére**_. 
+Az adminisztrátor jogosultsággal rendelkező felhasználóknak lehetősége van az adott feltöltések _**szerkesztésére**_ és _**törlésére**_ is. 
 
 ![Kezdőlap](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/kezdolap.png)
 
 A kezdőlap forráskódja a [HomePage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/HomePage.js) fájlban található.
 
+**Keresés funkció**
+A Kezdőlapon a felhasználónak lehetősége van leszűkíteni a megjelenítendő képek listáját a keresés funkció használatával. A keyword mezőbe való írást követően a Search funkciógombra kattintva a rendszer csak a keresési találatoknak megfelelő képeket jeleníti meg. A Reset funkciógombbal a felhasználónak lehetősége van alaphelyzetbe állítani a Kezdőlapot, így ismételten az összes elérhető képfájl megjelenítésre kerül. 
+
+![Keresés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/keres%C3%A9s.png)
+
+**Letöltés**
+A kártyán található Letöltés ikon segítségével a felhasználónak lehetősége van képfájlok letöltésére. 
+
+**Megjegyzés hozzáadása**
+A képhez tartozó kártyán szereplő Megjegyzés hozzáadása funkciógombra kattintva a rendszer a felhasználót a megjegyzés írása oldalra navigálja, ahol a felhasználónak lehetősége van megtekinteni a képhez tartozó korábbi megjegyzéseket, valamint a képzhez tartozó új megjegyzés hozzáadására is. 
+
+_**TODO: KÉP**_
+
+
+**Kép szerkesztése**
+A szerkesztés funkciógomb segítségével a felhasználónak lehetősége van képfájlhoz tartozó feltöltés szerkesztésére, annak átnevezésére. 
+
+![Szerkesztés](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/edit%20picture_name.png)
 
 ### **PROFILES** (only admin)
 * kilistázza az összes regisztrált felhasználót
