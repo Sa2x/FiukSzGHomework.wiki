@@ -24,11 +24,11 @@ A backend szerkezetét az alábbi mappastruktúrára bontottuk szét, az egyes f
 * Az távoli elérés megvalósításához és a megfelelő route mapping kivitelezéséhez a controller osztályokat a [_controllers_](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/main/java/szgbizt/fiuk/backend/Controllers) package-ben valósítottuk meg.
 * Az adatok megfelelő áramlásának biztosítása szempontjából létrehoztunk bizonyos DTO (Data Transfer Object) osztályokat, amik a [_DTOs_](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/main/java/szgbizt/fiuk/backend/DTOs) package-ben kerültek megvalósításra.
 * A webshopunk szempontjából releváns entitások számára meghatároztunk egyedi modeleket, amik segítségével könnyebben kezelhetővé válnak a weboldal minden aloldala és funckiója számára. Az egyes adattagok egységes modeljeit a [_models_](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/main/java/szgbizt/fiuk/backend/Models) package-ben deklaráltuk.
-* A perzisztens adattárolás és a data layerhez való könnyebb kapcsolódás szempontjából az adatréteghez közeli, ahhoz hozzáféréséhez szükséges osztályokat a [_repositories_](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/main/java/szgbizt/fiuk/backend/Repositories) package-ben deklaráltuk.
+* A perzisztens adattárolás és a data layerhez való könnyebb kapcsolódás szempontjából az adatréteghez közeli, ahhoz hozzáféréséhez szükséges osztályokat a [_repositories_](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/main/java/szgbizt/fiuk/backend/Repositories) package-ben valósítottuk meg.
 
 
 ## **Végpontok**
-A kliens számára elérhető funkcionalitásokat különböző végpontokon tettük elérhetővé. 
+A kliens számára elérhető funkcionalitásokat különböző végpontokon tettük elérhetővé. Az alábbi táblázat ismerteti az egyes végpontok elérési útvonalát, valamint a megfelelő REST metódus típusát.  
 
 | **Rest Method**      | **EndPoint**       | **Comment** |
 | -----------          | -----------    |-----------|
@@ -51,9 +51,7 @@ A kliens számára elérhető funkcionalitásokat különböző végpontokon tet
 | POST | /register| register | 
 | POST | /logout | logout | 
 
-
 ## Models
-
 ### Profile
 
 * id : long   -> BE
