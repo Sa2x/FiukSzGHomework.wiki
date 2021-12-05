@@ -30,14 +30,12 @@ Amennyiben a felhasználó még nem rendelkezik fiókkal, tehát nincs regisztr�
 A bejelentkezést követően a navigációs sávon megjelenik a bejelentkezett felhasználó neve, valamint a _Logout_ funkciógomb és a _Register_ és _Login_ funkciógombok elrejtésre kerülnek. 
 
 **Oldalsó menü**
-Az menüben található menüelemek segítségével a felhasználónak lehetősége van a különböző oldalak közötti navigálásra.
+Az menüben található menüelemek segítségével a felhasználónak lehetősége van a különböző oldalak közötti navigálásra. A menüben szerepel a Home (Kezdőlap) és az Upload (Feltöltés) menüelem is. A Home funkciógombra való kattintással a felhasználót a rendszer a kezdőlap felületre, az Upload funkciógombra való kattintás hatására pedig a Feltöltést felületre. 
+A Users menüpont kizárólag adminisztrátori jogosultsággal látható és érhető el a felhasználók számára.
 
+A navigációs komponensek (TopAppBar, LeftSiteDrawer) forráskódja a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappában találhatóak. 
 
-* az oldalsó elemen lehet változtatni az oldalak közül, oldalsó slidebar-on megjelenik: Home, Upload
-* oldalsó slidebar-on az edit profiles page csak az adminnak jelenik meg 
-
-Ezek a komponensek (TopAppBar, LeftSiteDrawer) a [_components_](https://github.com/Sa2x/FiukSzGHomework/tree/master/frontend/src/components) mappában találhatóak. 
-
+### Oldalak
 Az alkalmazáshoz a következő oldalak tartoznak:
 * Regisztrációs oldal
 * Bejelentkező oldal
