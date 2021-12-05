@@ -1,3 +1,30 @@
+# A távoli szolgáltatás (backend) dokumentációja
+A távoli szolgáltatás segítségével lehetőségünk adódik igénybe venni a webshopunk szolgáltatásait a weben keresztüli kommunikáció, avagy HTTP protokoll segítségével. 
+
+A távoli szolgáltatás segítségével kerültek megvalósításra az olyan metódusok, amiket a felhasználói felületen a felhasználó végrehajthat, igénybe vehet. A szolgáltatás által biztosított végpontokon keresztül a kliens lekérdezhet különböző információkat a szerver oldaltól, esetleg új adatokat küldhet ezekre.
+
+A szerver oldal biztosítja a kliens számára szükséges metódusokat:
+* Regisztráció
+* Bejelentkezés
+* CAFF fájl feltöltése
+* Böngészés a feltöltött CAFF fájlok között
+  * Keresés funkció
+* Megjegyzés írása a kiválasztott CAFF fájlhoz
+* CAFF fájl letöltése
+* Adminisztrátori jogosultsággal járó kiegészítő funkciók
+  * Képfájl törlése
+  * Felhasználói profil módosítása
+  * Felhasználói profil törlése
+
+
+### A backend felépítése
+A backend szerkezetét az alábbi mappastruktúrára bontottuk szét, az egyes funkcionalitások alapján:
+* A bejelentkezéshez, authentikációhoz kapcsolódó szolgáltatásokat az [_auth_](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/main/java/szgbizt/fiuk/backend) package-ben valósítottuk meg.
+
+
+## **Végpontok**
+A kliens számára elérhető funkcionalitásokat különböző végpontokon tettük elérhetővé. 
+
 | **Rest Method**      | **EndPoint**       | **Comment** |
 | -----------          | -----------    |-----------|
 | GET              | /images      | list of images |
