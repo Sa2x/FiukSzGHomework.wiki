@@ -1,4 +1,4 @@
-# A frontend (felhasználói) felület dokumentációja
+# A kliens (frontend) felület dokumentációja
 A felhasználói felület segítségével a felhasználónak lehetősége van a weboldalon a következő műveletek végrehajtására:
 * Regisztráció
 * Bejelentkezés
@@ -103,3 +103,32 @@ A módosítás funkciógombra kattintva a rendszer átnavigál a felhasználóho
 ![Felhasználók szerkesztése](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/admin_user_modify.png)
 
 A felhasználók oldal forráskódja a [UsersPage.js](https://github.com/Sa2x/FiukSzGHomework/blob/master/frontend/src/pages/UsersPage.js) fájlban található.
+
+
+## **A kliens tesztelése**
+A kliens tesztelése során manuális teszteket hajtottunk végre az oldalakon és az azokon szereplő felületi elemeken. 
+Az oldalakhoz tartozó helyes működést a mezővalidációk triggerelésével és kikényszerítésével, valamint a funkciógombok a kattintás hatására történő megfelelő működésével ellenőriztük. 
+
+### A tesztelés során végrehajtott tesztesetek
+**Nem bejelentkezett felhasználó**
+Bejelentkezés hiányában a felhasználónak nincs jogosultsága a Kezdőlap megnyitására és megtekintésére. A kezdőlap megjelenítése helyett egy tájékoztató üzenet jelenik meg a felhasználónak. 
+
+**Sikeres regisztráció**
+A regisztráció oldalon a felhasználó helyesen tölti ki a kötelező mezőket, majd a Submit gombra való kattintás hatására a rendszer egy üzenetben tájékoztatja a felhasználót a regisztráció sikerességéről. A felhasználó a regisztrációval be tud jelentkezni a rendszerbe. 
+
+**Sikertelen regisztráció**
+A regisztráció oldalon a felhasználó helytelenül tölti ki a kötelező mezőket, majd a Submit gombra való kattintás hatására a rendszer egy üzenetben tájékoztatja a felhasználót a regisztráció sikertelenségéről. A felhasználó a regisztrációval nem tud bejelentkezni a rendszerbe. 
+
+**Sikeres bejelentkezés**
+A bejelentkezés felületen a felhasználó helyesen tölti ki a kötelező mezőket, majd a Submit gombra való kattintás hatására a rendszer egy üzenetben tájékoztatja a felhasználót a bejelentkezés sikerességéről. A felhasználó bejelentkezése sikeres. 
+
+**Sikertelen bejelentkezés**
+A bejelentkezés felületen a felhasználó helytelenül tölti ki a kötelező mezőket, majd a Submit gombra való kattintás hatására a rendszer egy üzenetben tájékoztatja a felhasználót a bejelentkezés sikertelenségéről. A felhasználó bejelentkezése sikertelen. 
+
+
+**Oldalak elérése**
+A bejelentkezést követően a felhasználó számára elérhetőek a következő oldalak: Kezdőlap, Feltöltés. 
+
+
+
+
