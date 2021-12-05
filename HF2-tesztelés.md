@@ -22,3 +22,6 @@ A megfelelő működés teszteléséhez a rendszer komponenseit statikusan az In
 Ahogy az Infer logokon is látszik, komoly probléma a statikus analízis során nem keletkezett. Az eszköz kettő hibát talált a CaffParser.cpp fájlban, ahol a függvényívások eredményei változókba kerültek tárolásra, amelyekkel aztán a külső függvény módosítás nélkül vissza is tért. Ezt ugyan az Infer hibának jelzi, valójában a helyes működés szempontjából nincs jelentősége, a változóba kiemelés az olvashatóságot segíti.
 
 ### Valgrind:
+
+A Valgrind memóriaszivárgás tesztelő nem talált szivárgást a program futása során.
+![valgrind_log](https://github.com/Sa2x/FiukSzGHomework/blob/master/test_logs/infer_logs/valgrind_log.png)
