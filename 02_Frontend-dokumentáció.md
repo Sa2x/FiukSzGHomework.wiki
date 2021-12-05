@@ -78,7 +78,7 @@ A kártyán található Letöltés ikon segítségével a felhasználónak lehet
 **Megjegyzés hozzáadása**
 A képhez tartozó kártyán szereplő Megjegyzés hozzáadása funkciógombra kattintva a rendszer a felhasználót a megjegyzés írása oldalra navigálja, ahol a felhasználónak lehetősége van megtekinteni a képhez tartozó korábbi megjegyzéseket, valamint a képzhez tartozó új megjegyzés hozzáadására is. 
 
-_**TODO: KÉP**_
+![komment](https://github.com/Sa2x/FiukSzGHomework/blob/master/usecases/comment.png)
 
 
 **Kép szerkesztése**
