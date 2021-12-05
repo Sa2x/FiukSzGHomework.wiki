@@ -1,3 +1,5 @@
+# A CAFF Parser dokumentációja
+A CAFF Parser 
 ## Caff.h (Caff osztály)
 A Caff kiterjesztésű fájlok alapstruktúrája és azok szükséges adattagjainak felépítése.
 
@@ -31,6 +33,30 @@ Ezzel a parserral rengeteg meta adatot gyűjtünk ki és rendszerezünk és hozz
 
 
 Tesztelés
+# Tesztelés
+A megfelelő működés teszteléséhez a rendszer komponenseit statikusan az Infer eszközzel, dinamikusan pedig unit tesztekkel, vagy egyéb dinamikus keretrendszerekkel ellenőrizzük.
+
+## Parser:
+### Infer:
+* Caff.cpp
+
+  ![Caff.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/caff_cpp.PNG)
+
+* CaffParser.cpp
+
+  ![CaffParser.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/caffparser_cpp.PNG)
+
+* Ciff.cpp
+
+  ![Ciff.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/ciff_cpp.PNG)
+
+* main.cpp
+
+  ![main.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/main_cpp.PNG)
+
+Ahogy az Infer logokon is látszik, komoly probléma a statikus analízis során nem keletkezett. Az eszköz kettő hibát talált a CaffParser.cpp fájlban, ahol a függvényívások eredményei változókba kerültek tárolásra, amelyekkel aztán a külső függvény módosítás nélkül vissza is tért. Ezt ugyan az Infer hibának jelzi, valójában a helyes működés szempontjából nincs jelentősége, a változóba kiemelés az olvashatóságot segíti.
+
+### Valgrind:
 
 * Beolvasásnál van-e adat, túl sok-e az adat (legalább egyik) (1p)
 * Szemantikai ellenőrzések (magic, blokk ID-k) (2p)
