@@ -1,5 +1,5 @@
 # A CAFF Parser dokumentációja
-A CAFF Parser 
+A CAFF Parser struktúrája a következőképp épül fel: 
 ## Caff.h (Caff osztály)
 A Caff kiterjesztésű fájlok alapstruktúrája és azok szükséges adattagjainak felépítése.
 
@@ -11,17 +11,14 @@ A Caff kiterjesztésű fájlok alapstruktúrája és azok szükséges adattagjai
    * id alapjan eldonti, hogy parseCredits vagy parseAnimation
 
 ### parseCredits
-
    * Első 6 byte feldolgozása ( 2-1-1-1-1) Ez a dátum. 
    * Ezután 8 byte-ot beolvasunk, ez lesz a creator nevének hossza és utána 
    * ezt a hosszt felhasználva pedig beolvassuk a következő creator_length hosszú részt. Ezzel előállítjuk a szignatúrát.
 ### parseAnimation
-
   * Első 8 byte beolvasása, ez lesz a képkocka láthatóságának hossza miliszekundumban.
   * Ezután átadjuk a readObjectet a parseCiff függvénynek.
 
 ### parseCiff
-
   * Első 4 byte a magic, erre csak vizsgálunk, hogy tényleg CIFF fájl-e. 
   * Utána 8 byte a header hossz, ezt le kell menteni, mivel vannak a headerben változó hosszú részek és ezzel lehet azokat kezelni. 
   * 24 byte olvasása (8-8-8) ezek a content size, Width, Height, ezeket lementjük, mivel csekkolni kell, hogy a content size = Width * Height * 3.
