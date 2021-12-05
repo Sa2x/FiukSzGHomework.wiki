@@ -80,7 +80,7 @@ A szerver oldalon a működéshez szükséges és ahhoz eltárolt adatok strukt�
 Az API által távolról is elérhető végpontok helyes működéséről többek között manuálisan is megbizonyosodtunk. A szolgáltatás egyes végpontjait a [Postman](https://www.postman.com/) alkalmazáson keresztül meghívva képesek voltunk ellenőrizni a szerver helyes működését. A végpontok által fogadott és küldött JSON kérések segítségével ellenőrizhettük az szerver-kliens között végbemenő kommunikáció és annak formátumának helyességét. 
 
 ### Unit tesztek
+Az alkalmazás szerver oldali tesztelését először Unit tesztekkel kezdtük, a teszteket a Controller osztályok helyes működésére alapoztuk. A tesztelési fájlok megtalálhatóak a backend [tesztek](https://github.com/Sa2x/FiukSzGHomework/tree/master/backend/src/test/java/szgbizt/fiuk/backend) mappájában.
 
 ### Integrációs rendszerteszt 
-
-
+Miután a Unit tesztek sikeresen végbementek, a rendszer integrált, teljes működéséről szerettünk volna megbizonyosodni, ezért integrációs teszteket futtattunk a rendszer elemei között.  
