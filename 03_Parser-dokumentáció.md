@@ -45,7 +45,7 @@ Ezzel a parserral rengeteg meta adatot gyűjtünk ki és rendszerezünk és hozz
 
 ## A parser tesztelése
 A parser megfelelő működéséről tesztekkel bizonyosodtunk meg. A rendszer komponenseit statikusan az Infer eszközzel, dinamikusan pedig unit tesztekkel, vagy egyéb dinamikus keretrendszerekkel ellenőrizzük.
-### Infer:
+### Infer
 * Caff.cpp
 
   ![Caff.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/caff_cpp.PNG)
@@ -63,3 +63,8 @@ A parser megfelelő működéséről tesztekkel bizonyosodtunk meg. A rendszer k
   ![main.cpp_infer_log](https://github.com/Sa2x/FiukSzGHomework/blob/testing/test_logs/infer_logs/main_cpp.PNG)
 
 Ahogy az Infer logokon is látszik, komoly probléma a statikus analízis során nem keletkezett. Az eszköz kettő hibát talált a CaffParser.cpp fájlban, ahol a függvényívások eredményei változókba kerültek tárolásra, amelyekkel aztán a külső függvény módosítás nélkül vissza is tért. Ezt ugyan az Infer hibának jelzi, valójában a helyes működés szempontjából nincs jelentősége, a változóba kiemelés az olvashatóságot segíti.
+
+### Valgrind
+
+A Valgrind memóriaszivárgás tesztelő nem talált szivárgást a program futása során.
+![valgrind_log](https://github.com/Sa2x/FiukSzGHomework/blob/master/test_logs/infer_logs/valgrind_log.png)
