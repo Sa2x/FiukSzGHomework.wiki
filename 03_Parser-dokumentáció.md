@@ -28,3 +28,10 @@ A Caff kiterjesztésű fájlok alapstruktúrája és azok szükséges adattagjai
   * Ezután jön a content olvasása ez Width*Height*3 hosszú rész lesz, ez maga egy RGB kódolt kép, ezt le kell mentenünk valahová.
 
 Ezzel a parserral rengeteg meta adatot gyűjtünk ki és rendszerezünk és hozzá a képek pixeleit( byte sorban) és ezt küldjük ki a Java alkalmazásnak, ami majd ezt az információt kezeli és feldolgozza.
+
+
+Tesztelés
+
+* Beolvasásnál van-e adat, túl sok-e az adat (legalább egyik) (1p)
+* Szemantikai ellenőrzések (magic, blokk ID-k) (2p)
+* Struktúrális ellenőrzések (melyik blokkból mennyit olvastunk be, hossz mezők) (2p)
