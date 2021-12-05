@@ -5,7 +5,7 @@ A házi feladatként elkészített open source alkalmazásunk (online áruházun
 * A szolgáltatáshoz tartozó klienst pedig egy wepes kliensként valósítottuk meg, amivel a felhasználók számára biztosítjuk a rendszerhez való hozzáférést egy felhasználóbarát interfészen keresztül.
 
 ## **Parser**
-Az egyedi formátumú (CAFF - CrySyS Animated File Format) fájlok kezeléséhez szükséges parsert C++ kódban valósítottuk meg. Annak forráskódja a következő mappában található: [parser kód](https://github.com/Sa2x/FiukSzGHomework/tree/master/caffparser)
+Az egyedi formátumú (CAFF - CrySyS Animated File Format) fájlok kezeléséhez szükséges parsert C++ kódban valósítottuk meg, annak forráskódja a következő mappában található: [parser kód](https://github.com/Sa2x/FiukSzGHomework/tree/master/caffparser)
 
 A parser működése és annak dokumentálása a következő oldalon lett megvalósítva: [Parser dokumentáció](https://github.com/Sa2x/FiukSzGHomework/wiki/03_Parser-dokument%C3%A1ci%C3%B3)
 
