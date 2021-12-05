@@ -1,5 +1,5 @@
 # A távoli szolgáltatás (backend) dokumentációja
-A távoli szolgáltatás segítségével lehetőségünk adódik igénybe venni a webshopunk szolgáltatásait a weben keresztüli kommunikáció, avagy HTTP protokoll segítségével. 
+A távoli szolgáltatás (API - application programming interface) segítségével lehetőségünk adódik igénybe venni a webshopunk szolgáltatásait a weben keresztüli kommunikáció, avagy HTTP protokoll segítségével. 
 
 A távoli szolgáltatás segítségével kerültek megvalósításra az olyan metódusok, amiket a felhasználói felületen a felhasználó végrehajthat, igénybe vehet. A szolgáltatás által biztosított végpontokon keresztül a kliens lekérdezhet különböző információkat a szerver oldaltól, esetleg új adatokat küldhet ezekre.
 
@@ -52,15 +52,14 @@ A kliens számára elérhető funkcionalitásokat különböző végpontokon tet
 | POST | /logout | logout | 
 
 ## Models
+A szerver oldalon a működéshez szükséges és ahhoz eltárolt adatok struktúrája a következő modelekben valósult meg:
 ### Profile
-
 * id : long   -> BE
 * email : string   -> FE
 * password : string  -> FE
 * admin : bool  -> BE (hard code admin: email: admin@admin.com ; pw: password)
 
 ### Image
-
 * id : long  -> BE
 * name : string  -> FE
 * caff_file : string -> FE (BE preview képet eltárolja, csak egy link a db-ben a frontend ezt a linket hívja) 
@@ -70,8 +69,18 @@ A kliens számára elérhető funkcionalitásokat különböző végpontokon tet
 * comments : Array[Comment] -> FE
 
 ### Comment
-
 * id : long  -> BE
 * comment : string  -> FE
 * created_by : Profile -> FE
 * created_at : date -> BE
+
+
+## **A szerver tesztelése**
+### Postman
+Az API által távolról is elérhető végpontok helyes működéséről többek között manuálisan is megbizonyosodtunk. A szolgáltatás egyes végpontjait a [Postman](https://www.postman.com/) alkalmazáson keresztül meghívva képesek voltunk ellenőrizni a szerver helyes működését. A végpontok által fogadott és küldött JSON kérések segítségével ellenőrizhettük az szerver-kliens között végbemenő kommunikáció és annak formátumának helyességét. 
+
+### Unit tesztek
+
+### Integrációs rendszerteszt 
+
+
